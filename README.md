@@ -1,4 +1,4 @@
-![SPECTRUM LAB — logo](public/pwa-512x512.png)
+![SPECTRUM LAB — logo](https://raw.githubusercontent.com/wissal-amoud/projet-traitement-de-signal-twf/main/public/pwa-512x512.png)
 
 # SPECTRUM LAB — Traitement Numérique du Signal
 
