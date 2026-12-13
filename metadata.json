@@ -1,0 +1,6 @@
+{
+  "name": "SpectraLab TNS — Analyseur Spectral & Échantillonnage DSP",
+  "description": "Laboratoire interactif de Traitement Numérique du Signal : analyse spectrale FFT, théorème de Shannon-Nyquist, repliement spectral aux multiples de Fe, synthèse de Fourier, filtrage passe-bas et analyse vocale en temps réel.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}

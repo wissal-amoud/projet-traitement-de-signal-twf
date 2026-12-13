@@ -1,0 +1,123 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@theme {
+  --font-display: "Orbitron", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #05070f;
+    color: #eef4ff;
+    overflow-x: hidden;
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Animated violet/cyan cyber gradient backdrop */
+.cyber-bg-gradient {
+  background:
+    radial-gradient(ellipse 80% 55% at 15% 10%, rgba(139, 92, 246, 0.16), transparent 60%),
+    radial-gradient(ellipse 70% 50% at 85% 20%, rgba(0, 240, 255, 0.12), transparent 60%),
+    radial-gradient(ellipse 60% 50% at 50% 95%, rgba(255, 43, 214, 0.10), transparent 65%),
+    #05070f;
+  background-size: 140% 140%;
+  animation: cyberDrift 18s ease-in-out infinite alternate;
+}
+
+@keyframes cyberDrift {
+  0% {
+    background-position: 0% 0%, 100% 0%, 50% 100%;
+  }
+  100% {
+    background-position: 18% 12%, 82% 18%, 45% 88%;
+  }
+}
+
+/* Glassmorphism panels */
+.glass-panel {
+  background: rgba(11, 15, 31, 0.72);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(0, 240, 255, 0.14);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
+}
+
+.glass-panel-magenta {
+  background: rgba(14, 12, 30, 0.76);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 43, 214, 0.22);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
+}
+
+/* Neon text and status glows */
+.glow-cyan {
+  text-shadow: 0 0 12px rgba(0, 240, 255, 0.45);
+}
+
+.glow-magenta {
+  text-shadow: 0 0 12px rgba(255, 43, 214, 0.45);
+}
+
+/* Custom neon range slider */
+input[type="range"].neon-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(0, 240, 255, 0.28), rgba(255, 43, 214, 0.28));
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  outline: none;
+}
+
+input[type="range"].neon-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #00f0ff;
+  border: 2px solid #05070f;
+  box-shadow: 0 0 10px rgba(0, 240, 255, 0.85);
+  cursor: pointer;
+  transition: transform 200ms ease, background-color 200ms ease;
+}
+
+input[type="range"].neon-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+  background: #7df7ff;
+}
+
+input[type="range"].neon-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #00f0ff;
+  border: 2px solid #05070f;
+  box-shadow: 0 0 10px rgba(0, 240, 255, 0.85);
+  cursor: pointer;
+}
+
+.katex {
+  font-size: 1.02em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cyber-bg-gradient {
+    animation: none;
+  }
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}
